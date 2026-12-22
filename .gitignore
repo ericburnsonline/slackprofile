@@ -1,0 +1,82 @@
+# SlackProfile - Git Ignore
+
+# Private system inventories
+/inventories/
+*.inventory
+
+# User-generated installation profiles
+/profiles/
+/tagfiles/
+/master-tagfiles/
+
+# Profile backups and merge history
+*.backup-*/
+.*-stage-/
+.slackprofile.json
+
+# Local Slackware distribution trees and catalogs
+/distributions/
+/slackware64-*/
+/slackware-*/
+/catalogs/
+/iso/
+
+# Generated reports and output
+/reports/
+/output/
+/backups/
+/tmp/
+
+# Slackware packages and installation images
+*.txz
+*.tgz
+*.tbz
+*.tlz
+*.iso
+*.img
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+
+# Test coverage
+.coverage
+.coverage.*
+htmlcov/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+/config.local.json
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+*~
+
+# IDE and editor settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
